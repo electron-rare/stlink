@@ -77,7 +77,7 @@ flash loader. This step is skipped with \--no-reset and \--connect-under-reset.
 On Unix, *SIGINT* (Ctrl+C) and *SIGTERM* ask *st-util* to shut down.
 It lets the current ST-LINK access finish, tries to resume the core and
 closes the ST-LINK. It exits with status 1 for *SIGINT* and 0 for *SIGTERM*.
-With \--remote, a blocking read may delay shutdown until data arrives.
+With \--remote, shutdown may be delayed until st-server replies.
 
 During flash erase and programming, *st-util* checks for a signal before
 each page. The flash may be only partly programmed. If a forced kill or a
